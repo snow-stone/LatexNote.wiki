@@ -42,7 +42,7 @@ $ ... f' ...$
 ```
 
 ## latexdiff
-Requires installation
+May require installation
 ```bash
 $ latexdiff draft.tex revision.tex > diff.tex
 ```
