@@ -10,6 +10,7 @@ $ sudo yum install texlive-*  # much more packages including /usr/share/texlive/
 #### Fonts
 Fonts installation : folder 'fonts' at the same level as 'tex' 
 ```
+# texmf is under at $HOME
 [texmf]$ tree
 .
 |-- fonts 
