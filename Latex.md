@@ -1,5 +1,14 @@
 ## latex
 
+### workFlow
+```bash
+$ latex myarticle       # LaTeX Warning: There were undefined references.
+$ bibtex myarticle
+$ latex myarticle       # LaTeX Warning: There were undefined references.
+$ latex myarticle       # no more warning
+$ pdflatex myarticle    # generate pdf
+```
+
 ### Installation
 #### Texlive
 A full installation of texlive is different from an ordinary one.  
