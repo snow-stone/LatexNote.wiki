@@ -222,3 +222,6 @@ If using bibtex, the `*.bib` file must also be encoded in UTF-8
 ## bibtex
 bibtex seems to load the *.bib file at the head of *.tex then proceed. But there will be no special character like "&", if there is tex will bring up error.   
 How to escape then `&` ? Use `\&`
+
+## subcaption
+usage [here](https://tex.stackexchange.com/questions/333249/controlling-subfigure-captions-and-subfigure-placement)
